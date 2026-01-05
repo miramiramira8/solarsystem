@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Solar System</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <main class="stars">
+        <div class="solar-system">
+            <div class="planet" data-index="0"></div><!-- sun -->
+            <div class="planet" data-index="1"></div><!-- mercuty -->
+            <div class="planet" data-index="2"></div><!-- venus -->
+            <div class="planet" data-index="3"></div><!-- earth -->
+            <div class="planet" data-index="4"></div><!-- mars -->
+            <div class="planet" data-index="5"></div><!-- jupiter -->
+            <div class="planet" data-index="6"></div><!-- saturn -->
+            <div class="planet" data-index="7"></div><!-- neptune -->
+            <div class="planet" data-index="8"></div><!-- uranus -->
+        </div>
+
+        <!-- Info panel -->
+        <div class="planet-info hidden">
+            <h2 id="planet-name"></h2>
+            <p id="planet-description"></p>
+            <button id="next-fact">Next Fact</button>
+            <button id="back-btn">Back to Solar System</button>
+        </div>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
